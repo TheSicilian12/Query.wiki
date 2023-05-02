@@ -1,7 +1,7 @@
-Features:
+> Features:
 
-1. Questions (Full CRUD) \n
-    Logged in users can post questions. \n
+> 1. Questions (Full CRUD)
+    Logged in users can post questions.
     Any user can view their questions.
     Logged in users can edit their questions.
     Logged in users can delete their questions.

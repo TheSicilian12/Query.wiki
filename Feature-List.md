@@ -1,10 +1,10 @@
-> Features:
+Features:
 
-> 1. Questions (Full CRUD)
-    Logged in users can post questions.
-    Any user can view their questions.
-    Logged in users can edit their questions.
-    Logged in users can delete their questions.
+1. Questions (Full CRUD)
+   * Logged in users can post questions.
+   * Any user can view their questions.
+   * Logged in users can edit their questions.
+   * Logged in users can delete their questions.
 
 2. Answers / Comments (Full CRUD)
     Logged in users can post Answers / Comments to questions.

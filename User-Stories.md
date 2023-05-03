@@ -1,8 +1,8 @@
 Questions
-> As a registered and authorized user, I will be able to post questions via the question form.
-> As a registered and authorized user, I will be able to delete questions that I have posted.
-> As a registered and authorized user, I will be able to edit questions that I have posted.
-> As any user, I will be able to read questions posted by other users.
+* > As a registered and authorized user, I will be able to post questions via the question form.
+* > As a registered and authorized user, I will be able to delete questions that I have posted.
+* > As a registered and authorized user, I will be able to edit questions that I have posted.
+* > As any user, I will be able to read questions posted by other users.
 
 Answers / Comments
 > As a registered and authorized user, I will be able to post Answers / Comments on other users posts via the Answers / Comments form.

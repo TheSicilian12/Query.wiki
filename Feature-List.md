@@ -19,6 +19,6 @@ Features:
 4. Replies to Answers / Comments (Partial CRUD)
    *  Logged in users can post replies to Answers / Comments.
    *  Any user can view replies.
-   *  Logged in users can edit their replies.
+   *  Logged in users can delete their replies.
     
 
